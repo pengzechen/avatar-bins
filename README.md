@@ -7,6 +7,8 @@ Avatar OS 的二进制资产仓库。**代码仓库不再跟踪这些文件**，
 
 - Release tag: `bins-20261203`
 - 对应代码仓库 commit: `3009642`（dev 上 merge `407d44b` 之前的内容即为其父链）
+- 大文件（rootfs-x86_64、aarch64 linux.bin）以 `.gz` 压缩存放；
+  `tools/fetch_bins.sh` 会解压后按清单 sha256 校验。
 - 资产列表与校验和见 [`bins.manifest`](bins.manifest)：
   ```
   <sha256> <size> <代码仓库中的目标路径> <本仓库 Release 资产名>
